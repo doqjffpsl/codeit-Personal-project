@@ -94,7 +94,7 @@ streamlit run app.py
 
  https://codeit-project-gk46kjufbjwgxeau8zsnr6.streamlit.app/
 
-[pinkluna.shop](pinkluna.shop)
+[pinkluna.shop](http://pinkluna.shop)
 ( 2026.04.27 SSL발급 진행중 )
 ( 2026.12.29 정상 작동 확인 . 도메인 기간 : ~2027.04.27 )
 
